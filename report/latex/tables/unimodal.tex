@@ -1,0 +1,14 @@
+\begin{tabular}{llrrr}
+\toprule
+System & Evidence for a photo & R@1 & R@5 & R@10 \\
+\midrule
+Text only & its generated caption & 20.21 & 37.83 & 46.71 \\
+Text only + U & its generated caption, U-bank bias & 20.87 & 39.61 & 48.78 \\
+Image-only bank (I) & photo vector, bias from photos & 28.62 & 53.70 & 64.86 \\
+Plain CLIP (A) & photo vector & 30.49 & 55.96 & 66.81 \\
+Proposed (U) & photo vector, bias from generated text & 37.99 & 63.45 & 73.42 \\
+\midrule
+Caption fusion & photo and caption vectors & 33.04 & 58.73 & 69.47 \\
+Caption fusion + U & photo and caption vectors, U-bank bias & 40.14 & 65.71 & 75.45 \\
+\bottomrule
+\end{tabular}

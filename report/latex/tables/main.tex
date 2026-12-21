@@ -1,0 +1,21 @@
+\begin{tabular}{llrlrr}
+\toprule
+Bank & Reference bank & Size & R@1 (min--max) & R@5 & R@10 \\
+\midrule
+A & none (plain CLIP) & -- & 30.49 & 55.96 & 66.81 \\
+I & the bank photos themselves, no text & 22,657 & 28.62 (28.57--28.66) & 53.70 & 64.86 \\
+B & Flickr30k human, 5 per photo & 29,000 & 34.17 (34.05--34.28) & 59.40 & 69.87 \\
+\midrule
+E & beam caption, 1 per photo (midterm) & 22,657 & 37.26 (37.21--37.31) & 62.89 & 73.02 \\
+E-rand & random subset of E, size of E-dedup & 13,227 & 37.25 (37.25--37.26) & 62.85 & 72.93 \\
+E-dedup & E, repeats removed & 13,227 & 37.63 (37.52--37.75) & 63.23 & 73.41 \\
+S1 & sampled captions, 1 per photo & 22,657 & 37.69 (37.63--37.77) & 63.10 & 73.05 \\
+S5 & sampled captions, 5 per photo & 113,285 & 37.88 (37.81--37.98) & 63.29 & 73.32 \\
+ES & E + S5, repeats kept & 135,942 & 37.91 (37.88--37.94) & 63.39 & 73.24 \\
+U-rand & random subset of U, size of E & 22,657 & 37.60 (37.50--37.66) & 63.13 & 73.15 \\
+U & \textbf{E + S5, repeats removed (proposed)} & 115,105 & 37.99 (37.92--38.03) & 63.45 & 73.42 \\
+\midrule
+D & COCO human, 1 per photo & 22,657 & 37.98 (37.90--38.10) & 63.33 & 73.47 \\
+C & COCO human, 5 per photo & 113,369 & 38.08 (38.02--38.12) & 63.43 & 73.62 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,15 @@
+\begin{tabular}{llr}
+\toprule
+Step & When & Cost \\
+\midrule
+5 sampled captions per photo & offline, once & 25 ms per photo, 4.2 GB \\
+30,009 photos (banks of 3 seeds) & offline, once & 12.7 min \\
+Bias of 5,000 photos & offline, when the archive changes & 119 ms \\
+Bank in memory (115,105 vectors) & offline only & 225 MB \\
+\midrule
+Search, plain CLIP & per query & 0.07 ms \\
+Search with the bias & per query & 0.08 ms \\
+Query encoding and search with the bias & per query & 5.82 ms \\
+Peak GPU memory online &  & 949 MB \\
+\bottomrule
+\end{tabular}
