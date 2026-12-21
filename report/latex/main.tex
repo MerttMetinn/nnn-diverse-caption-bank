@@ -95,7 +95,7 @@ Table~\ref{tab:alternatives} compares the approaches.
 \centering\small
 \caption{Closest alternatives in the setting of a new archive without text.}
 \label{tab:alternatives}
-\begin{tabularx}{\textwidth}{@{}p{2.9cm}YYY@{}}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.9cm}YYY@{}}
 \toprule
 Alternative & What it can do & Where it falls short here & Difference of this work \\
 \midrule
@@ -413,7 +413,7 @@ On seed 0, U corrects 2,952 queries that plain CLIP gets wrong and breaks 1,073 
 Compared with the midterm bank it wins 742 and loses 569.
 
 \begin{itemize}
-\item \textbf{Most remaining errors are near misses.} For 41\% of U's 15,505 errors the correct
+\item \textbf{Many remaining errors are near misses.} For 41\% of U's 15,505 errors the correct
 photo is at rank 2 to 5. The wrong first photo resembles the correct one: their mean CLIP
 similarity is 0.70, against 0.47 for a random photo.
 \item \textbf{One correct photo per query.} The query ``a large plane is flying in the sky'' fits
@@ -433,7 +433,7 @@ Randomly drawn examples of each case are in \texttt{results/failure.md}.
 
 \texttt{python demo/app.py} opens a local page that shows plain CLIP, the midterm bank and the proposed
 bank side by side, with an option to search the blurred archive. It needs no dataset or
-GPU. The example queries were drawn at random within each case.
+GPU. The example queries were drawn at random within each case, except the incomplete one, which shortens another example.
 \begin{itemize}
 \item \emph{Typical case:} ``A pile of luggage and boxes inside a room.'' Plain CLIP puts a hub photo
 first, which is first for 46 test queries. Both corrected systems return the right photo.
