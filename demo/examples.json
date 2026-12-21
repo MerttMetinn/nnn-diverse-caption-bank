@@ -1,0 +1,42 @@
+[
+ {
+  "case": "Hub corrected",
+  "query": "Two side by side pictures show a dog and a cat.",
+  "target": 399769
+ },
+ {
+  "case": "Hub corrected",
+  "query": "A pile of luggage and boxes inside a room.",
+  "target": 556120
+ },
+ {
+  "case": "Hub corrected",
+  "query": "A plastic container filled with donuts next to coffee.",
+  "target": 375205
+ },
+ {
+  "case": "Only proposed right",
+  "query": "The black and white is in a planter next to a tree.",
+  "target": 350522
+ },
+ {
+  "case": "Still wrong",
+  "query": "a group of sheep on a big grassy field full of sheep",
+  "target": 410428
+ },
+ {
+  "case": "Still wrong",
+  "query": "A large building that has a train passing by it.",
+  "target": 221190
+ },
+ {
+  "case": "Made worse",
+  "query": "a white cow walking in an inhabited area of a nieghborhood",
+  "target": 77360
+ },
+ {
+  "case": "Incomplete query",
+  "query": "Two side by",
+  "target": 399769
+ }
+]
