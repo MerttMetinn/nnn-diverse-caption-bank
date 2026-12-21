@@ -1,0 +1,58 @@
+{
+ "U_vs_A": {
+  "both_right": 6553,
+  "only_U": 2952,
+  "only_A": 1073,
+  "both_wrong": 14432
+ },
+ "U_vs_D": {
+  "both_right": 8792,
+  "only_U": 713,
+  "only_D": 693,
+  "both_wrong": 14812
+ },
+ "U_vs_E": {
+  "both_right": 8763,
+  "only_U": 742,
+  "only_E": 569,
+  "both_wrong": 14936
+ },
+ "U_misses": {
+  "count": 15505,
+  "correct_in_rank_2_5": 0.41044824250241857,
+  "correct_in_rank_6_10": 0.16046436633344083,
+  "correct_beyond_100": 0.04334085778781038
+ },
+ "top1_vs_correct_photo_similarity": {
+  "U_misses_mean": 0.6998031139373779,
+  "random_photo_mean": 0.4718461036682129
+ },
+ "r1_by_query_words": {
+  "<=8": {
+   "queries": 4315,
+   "A": 26.998841251448436,
+   "U": 33.32560834298957
+  },
+  "9-10": {
+   "queries": 10980,
+   "A": 28.123861566484514,
+   "U": 35.09107468123862
+  },
+  "11-13": {
+   "queries": 7645,
+   "A": 33.224329627207325,
+   "U": 41.63505559189012
+  },
+  ">=14": {
+   "queries": 2070,
+   "A": 40.2415458937198,
+   "U": 49.806763285024154
+  }
+ },
+ "captions_with_truncated_giraffe": {
+  "beam": 444,
+  "beam_total": 30009,
+  "sampled": 1335,
+  "sampled_total": 150045
+ }
+}
